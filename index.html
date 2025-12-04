@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilo.css">
+    <title>Laboratorio 5</title>
+</head>
+
+<body>
+    <h1>Mini tragamonedas</h1>
+
+    <!-- Con este botón se ejecuta la función encargada del proceso de juego. -->
+    <div id="jugar">
+        <button type="button" onclick="girar()">Jugar</button>
+        <label style="font-size: 12px; color: gray;">Presiona el botón para empezar a jugar</label>
+    </div>
+
+    <!-- Esta sección de divs posee los carretes. -->
+    <div id="panel">
+        <div class="carrete" id="carrete1">
+            <img src="img/resultado1.jpg" alt="">
+        </div>
+        <div class="carrete" id="carrete2">
+            <img src="img/resultado2.jpg" alt="">
+        </div>
+        <div class="carrete" id="carrete3">
+            <img src="img/resultado3.jpg" alt="">
+        </div>
+    </div>
+
+    <!-- Esta sección es para llevar registro del resultado más reciente. -->
+    <div id="resultado">
+        <p></p>
+    </div>
+
+    <!-- Aquí se lleva el historial de resultados. -->
+    <div id="historial">
+        
+    </div>
+
+    <h3>Estadísticas</h3>
+    <table id="tabla-estadisticas">
+        <tr>
+            <th>Ganadas</th>
+            <th>Casi</th>
+            <th>Perdidas</th>
+        </tr>
+        <tr>
+            <td id="ganadas">0</td>
+            <td id="casi">0</td>
+            <td id="perdidas">0</td>
+        </tr>
+    </table>
+   
+
+
+    <script src="funcionalidad.js"></script>
+</body>
+
+</html>
